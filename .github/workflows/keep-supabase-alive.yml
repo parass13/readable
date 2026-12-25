@@ -12,6 +12,6 @@ jobs:
     steps:
       - name: Query Supabase REST API
         run: |
-          curl -f -s "${{ secrets.SUPABASE_URL }}/rest/v1/user_details?select=*&limit=1" \
+          curl -f -s "${{ secrets.SUPABASE_URL }}/rest/v1/keep_alive?select=*&limit=1" \
             -H "apikey: ${{ secrets.SUPABASE_KEY }}" \
             -H "Authorization: Bearer ${{ secrets.SUPABASE_KEY }}"
