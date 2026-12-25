@@ -12,6 +12,6 @@ How It Works
 Maintenance Notes
 
 • 60-Day GitHub Schedule Rule: GitHub automatically pauses scheduled (cron) workflows if a repository has no new commits for 60 days. If you receive an email notice from GitHub, open the Actions tab and click Enable workflow.
-• Best-Effort Keep-Alive: Scheduled pings help maintain regular database traffic, though Free-tier projects do not carry an uptime SLA—always keep an eye on your inbox for any Supabase inactivity notices. [1] (/goto?url=CAESqgEBxCJF1-3HjWJSTPT8gB9P7NB9fro3QfmRZivNxrkrkE7nAFXiNp9hClQwDcT51c-xiOYxnCCVkuURZvS1F7bUVWcI0YpRVrVDe0z2HSF9Vmb_PbARSRx9y_d2WAOstcM0gFon85F5LVLxBSpadT8aYjMmqXO74YSO7hVIH7Q3WOecyie44K2uztfNyyO1Nl5TpmSewFzs2w8XAUPpyJ2YgQLVNvXkGxhPAw)
+• Best-Effort Keep-Alive: Scheduled pings help maintain regular database traffic, though Free-tier projects do not carry an uptime SLA—always keep an eye on your inbox for any Supabase inactivity notices.
 To add it, click the green Add a README button on your repository's main page, paste the content inside, and click Commit changes....
-Would you like to include a live GitHub Actions status badge at the top of the README so you can see at a glance whether the latest ping passed?
+
