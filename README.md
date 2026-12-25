@@ -12,6 +12,10 @@ Automated GitHub Actions workflow that sends lightweight, scheduled REST API que
 **Maintenance Notes**
 
 • 60-Day GitHub Schedule Rule: GitHub automatically pauses scheduled (cron) workflows if a repository has no new commits for 60 days. If you receive an email notice from GitHub, open the Actions tab and click Enable workflow.
+
+
 • Best-Effort Keep-Alive: Scheduled pings help maintain regular database traffic, though Free-tier projects do not carry an uptime SLA—always keep an eye on your inbox for any Supabase inactivity notices.
+
+
 To add it, click the green Add a README button on your repository's main page, paste the content inside, and click Commit changes....
 
